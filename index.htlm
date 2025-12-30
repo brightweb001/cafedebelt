@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café De Belt – Valkenswaard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .info-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .info-box h2 {
+            margin-top: 0;
+        }
+        .contact-details p {
+            margin: 8px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            margin-top: 40px;
+        }
+        a.button {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #0077cc;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 12px;
+        }
+        a.button:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Café De Belt</h1>
+    <p>Gezellig café in het hart van Valkenswaard</p>
+</header>
+
+<div class="container">
+
+    <div class="info-box">
+        <h2>📍 Adres</h2>
+        <p><strong>Markt 26</strong></p>
+        <p><strong>5554 CC Valkenswaard</strong></p>
+    </div>
+
+    <div class="info-box contact-details">
+        <h2>📞 Contact</h2>
+        <p>Telefoon: <a href="tel:+31402047688">040-204-7688</a></p>
+        <p>Website: <a href="http://cafe-de-bel.nl" target="_blank">cafe-de-bel.nl</a></p>
+    </div>
+
+    <div class="info-box">
+        <h2>⏰ Openingstijden</h2>
+        <p>Vandaag geopend ⋅ sluit om <strong>01:00</strong></p>
+    </div>
+
+    <div class="info-box">
+        <h2>💶 Prijsindicatie</h2>
+        <p>€10-30 per persoon</p>
+    </div>
+
+    <div class="info-box">
+        <h2>🌈 Extra info</h2>
+        <p>LGBTQ+ vriendelijk café</p>
+    </div>
+
+    <div class="info-box">
+        <h2>📍 Locatie op kaart</h2>
+        <p>Pluscode: <strong>9F25+7G Valkenswaard</strong></p>
+        <!-- Google Maps embed (optioneel) -->
+        <iframe
+            width="100%"
+            height="250"
+            style="border:0"
+            loading="lazy"
+            allowfullscreen
+            src="https://www.google.com/maps/embed/v1/place?key=YOUR_GOOGLE_MAPS_API_KEY&q=Markt+26+5554+CC+Valkenswaard">
+        </iframe>
+        <p><em>Vervang <strong>YOUR_GOOGLE_MAPS_API_KEY</strong> met je eigen key als je de kaart wil tonen.</em></p>
+    </div>
+
+    <div class="info-box">
+        <h2>📣 Beoordelingen</h2>
+        <p>Gemeld door 318 personen</p>
+    </div>
+
+    <div class="info-box">
+        <h2>👉 Bezoek ons!</h2>
+        <a href="http://cafe-de-bel.nl" class="button" target="_blank">Bezoek de website</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Café De Belt – Markt 26, Valkenswaard</p>
+</footer>
+
+</body>
+</html>
